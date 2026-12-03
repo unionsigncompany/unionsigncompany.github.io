@@ -74,4 +74,20 @@ h1,h2{margin:0;font-family:Impact,"Arial Narrow",Arial,sans-serif;text-transform
 .photo-services{padding:10px 14px 20px}
 .photo-service span{font-size:17px}
 }
-\n.detail-link{display:inline-block;margin-top:18px;color:var(--orange);font-weight:900}.detail-link:hover{text-decoration:underline}\n
+
+.detail-link{display:inline-block;margin-top:18px;color:var(--orange);font-weight:900}.detail-link:hover{text-decoration:underline}
+
+/* Approved Union Sign Company black-and-white branding. */
+:root{--black:#090909;--charcoal:#191919;--steel:#373737;--paper:#f3f3f3;--ink:#171717;--orange:#fff;--orange2:#171717;--lime:#f3f3f3}
+:focus-visible{outline-color:#929292}
+.brand img,.footer-logo{filter:invert(1)}
+.btn,.filter.active,.mobile-bar a:last-child{color:#090909}
+.btn:hover{background:#dedede;color:#090909;border-color:#dedede}
+.btn-outline{color:#fff}.btn-outline:hover{color:#090909}
+.nav a:hover{color:#ddd;text-decoration:underline}
+.dark-text,.card b,.card a,.steps span{color:#171717}
+.split{background:#171717}.split-side{color:#171717}
+.page-hero{background:linear-gradient(135deg,#292929,#090909 70%)}
+.detail-link{color:#fff}
+.brand-statement{font-weight:700;letter-spacing:.02em;color:#fff}
+.brand-badge{display:block;width:120px;height:auto;filter:invert(1);margin-bottom:24px}
